@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "vite",
 
-  "build": "node ssr-build.js",
+    "build": "vite build && node ssr-build.js",
     "preview": "vite preview",
     "deploy:vercel": "npm run build && vercel --prod",
     "deploy:netlify": "npm run build && netlify deploy --prod",
